@@ -1,0 +1,75 @@
+{
+  "title": "BLE Presence Tracker",
+  "config": {
+    "step": {
+      "user": {
+        "title": "BLE-Tag hinzufügen",
+        "menu_options": {
+          "scan": "BLE-Scan starten",
+          "manual": "MAC-Adresse manuell eingeben"
+        }
+      },
+      "manual": {
+        "title": "BLE-Tag manuell hinzufügen",
+        "description": "Die feste BLE-MAC-Adresse des Tags eingeben.",
+        "data": {
+          "name": "Trackername",
+          "address": "BLE-MAC-Adresse"
+        }
+      },
+      "scan": {
+        "title": "Ergebnis des BLE-Scans",
+        "description": "Während der letzten 8 Sekunden empfangene BLE-Geräte, nach Empfangsstärke sortiert. Der RSSI-Wert ist keine Entfernungsangabe.\n\n{devices}",
+        "data": {
+          "choice": "Neuen Tag auswählen oder erneut scannen"
+        }
+      },
+      "name": {
+        "title": "BLE-Tag benennen",
+        "description": "Adresse: {address} · Empfang: {rssi} dBm",
+        "data": {
+          "name": "Trackername"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Ungültige BLE-Adresse",
+      "invalid_name": "Bitte einen Namen eingeben"
+    },
+    "abort": {
+      "already_configured": "Dieser Tag ist bereits integriert",
+      "no_scanner": "Kein aktiver Bluetooth-Empfänger verfügbar",
+      "no_device": "Kein Gerät ausgewählt"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "BLE Presence Tracker",
+        "menu_options": {
+          "settings": "Anwesenheit einstellen",
+          "scan": "BLE-Geräte scannen"
+        }
+      },
+      "settings": {
+        "title": "Anwesenheit einstellen",
+        "data": {
+          "away_timeout": "Zeit bis zur Abwesenheit",
+          "min_rssi": "Minimale Signalstärke",
+          "confirm_packets": "Pakete zur Anwesenheitsbestätigung"
+        }
+      },
+      "scan": {
+        "title": "Ergebnis des BLE-Scans",
+        "description": "Frisch empfangene BLE-Geräte des 8-Sekunden-Scans, nach Signalstärke sortiert. Bereits integrierte Tags sind markiert. Zum Hinzufügen eines neuen Tags: Integration hinzufügen → BLE Presence Tracker.\n\n{devices}",
+        "data": {
+          "choice": "Aktion"
+        }
+      }
+    },
+    "abort": {
+      "scan_complete": "BLE-Scan abgeschlossen",
+      "no_scanner": "Kein aktiver Bluetooth-Empfänger verfügbar"
+    }
+  }
+}

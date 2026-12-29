@@ -1,0 +1,75 @@
+{
+  "title": "BLE Presence Tracker",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a BLE tag",
+        "menu_options": {
+          "scan": "Start BLE scan",
+          "manual": "Enter MAC address manually"
+        }
+      },
+      "manual": {
+        "title": "Add a BLE tag manually",
+        "description": "Enter a fixed BLE MAC address.",
+        "data": {
+          "name": "Name",
+          "address": "BLE MAC address"
+        }
+      },
+      "scan": {
+        "title": "BLE scan results",
+        "description": "Live advertisements detected during the latest 8-second scan, strongest signal first. Signal strength is approximate, not distance.\n\n{devices}",
+        "data": {
+          "choice": "Select a new tag, or scan again"
+        }
+      },
+      "name": {
+        "title": "Name the BLE tag",
+        "description": "Address: {address} · Signal: {rssi} dBm",
+        "data": {
+          "name": "Tracker name"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid BLE address",
+      "invalid_name": "Please enter a name"
+    },
+    "abort": {
+      "already_configured": "This tag is already configured",
+      "no_scanner": "No active Bluetooth scanner available",
+      "no_device": "No device selected"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "BLE Presence Tracker",
+        "menu_options": {
+          "settings": "Presence settings",
+          "scan": "Scan BLE devices"
+        }
+      },
+      "settings": {
+        "title": "Presence settings",
+        "data": {
+          "away_timeout": "Time until away",
+          "min_rssi": "Minimum signal strength",
+          "confirm_packets": "Packets required for presence"
+        }
+      },
+      "scan": {
+        "title": "BLE scan results",
+        "description": "Fresh BLE advertisements from the last 8-second scan, sorted by strongest signal. Already added tags are marked. To add a new tag, use Add integration → BLE Presence Tracker.\n\n{devices}",
+        "data": {
+          "choice": "Action"
+        }
+      }
+    },
+    "abort": {
+      "scan_complete": "BLE scan finished",
+      "no_scanner": "No active Bluetooth scanner available"
+    }
+  }
+}

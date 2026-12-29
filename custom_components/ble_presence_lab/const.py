@@ -1,0 +1,12 @@
+"""Constants for BLE Presence Tracker."""
+DOMAIN = "ble_presence_lab"
+CONF_ADDRESS = "address"
+CONF_NAME = "name"
+CONF_AWAY_TIMEOUT = "away_timeout"
+CONF_MIN_RSSI = "min_rssi"
+CONF_CONFIRM_PACKETS = "confirm_packets"
+DEFAULT_AWAY_TIMEOUT = 300
+DEFAULT_MIN_RSSI = -100
+DEFAULT_CONFIRM_PACKETS = 2
+CONFIRM_WINDOW_SECONDS = 30
+UPDATE_INTERVAL_SECONDS = 10
